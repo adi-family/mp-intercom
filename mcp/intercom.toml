@@ -1,0 +1,6 @@
+name = "Intercom"
+description = "Intercom's official remote MCP server — search customer conversations, contacts, and support threads."
+
+[transport]
+kind = "http"
+url = "https://mcp.intercom.com/mcp"
