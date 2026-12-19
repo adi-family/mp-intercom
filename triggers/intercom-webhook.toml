@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Intercom webhook deliveries, verifies X-Hub-Signature (HMAC-SHA1), emits intercom.<topic> ADI events, and optionally launches a support triage agent."
+enabled = false
+code_file = "intercom-webhook.ts"
+
+[extra]
+client_secret_env = "INTERCOM_CLIENT_SECRET"
+agent = ""
+events = "conversation.user.created,conversation.user.replied,ticket.created"
+emit_events = "true"
